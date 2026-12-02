@@ -3,6 +3,7 @@ import Aheader from '../Acoman/Aheader'
 import ApageHeader from '../Acoman/ApageHeader'
 import axios from 'axios'
 import { useNavigate } from 'react-router-dom'
+import { toast } from 'react-toastify'
 
 function ServicesAdd() {
 
@@ -28,6 +29,7 @@ function ServicesAdd() {
 
         if (service.name == "" || service.img == "" || service.desc == "") {
             console.log("Pls data feild first")
+            toast.error("Pls data feild first")
             return false
         }
 
@@ -35,6 +37,7 @@ function ServicesAdd() {
             const res = await axios.post("http://localhost:3000/services", service)
             console.log(res.data)
             console.log("Service Added")
+            toast.success("Services added")
             setservice({
                 id: "",
                 name: "",
@@ -44,6 +47,7 @@ function ServicesAdd() {
             redirect("/servicemange")
         } catch (error) {
             console.log("Api Data not found", error)
+            toast.error("Api Data Not Found")
         }
     }
 

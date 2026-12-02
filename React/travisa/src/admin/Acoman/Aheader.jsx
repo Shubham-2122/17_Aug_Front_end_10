@@ -26,8 +26,13 @@ function Aheader() {
                                     <div className="dropdown-menu m-0">
                                         <NavLink to="/servicemange" className="dropdown-item">Manage</NavLink>
                                         <NavLink to="/serviceadd" className="dropdown-item">Addform</NavLink>
-                                     
-                                      
+                                    </div>
+                                </div>
+                                 <div className="nav-item dropdown">
+                                    <a href="#" className="nav-link" data-bs-toggle="dropdown"><span className="dropdown-toggle">Counrty</span></a>
+                                    <div className="dropdown-menu m-0">
+                                        <NavLink to="/courtymange" className="dropdown-item">Manage</NavLink>
+                                        {/* <NavLink to="/serviceadd" className="dropdown-item">Addform</NavLink> */}
                                     </div>
                                 </div>
                                 <div className="nav-item dropdown">
