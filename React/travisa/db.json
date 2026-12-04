@@ -46,34 +46,28 @@
     {
       "id": "2",
       "name": "Student Visa",
-      "desc": "Hello Business Visa Apply for Rajkot",
+      "desc": "Hello Business Visa Apply for Rajkot from new visa",
       "img": "https://hldak.mmtcdn.com/prod-s3-hld-hpcmsadmin/holidays/images/phonixImages/Increase-Visa-Approval-Chances-Landing.jpg"
-    },
-    {
-      "id": "3",
-      "name": "Job Visa",
-      "desc": "Hello Business Visa Apply for Goa",
-      "img": "https://hldak.mmtcdn.com/prod-s3-hld-hpcmsadmin/holidays/images/phonixImages/Nainital-%20A.jpg?crop=134:207&downsize=134:207"
     },
     {
       "id": "GnvW82Wsfrw",
       "name": "residance visa",
       "img": "https://hldak.mmtcdn.com/prod-s3-hld-hpcmsadmin/holidays/images/phonixImages/Himachal-%20A.jpg?crop=134:207&downsize=134:207",
-      "desc": "adjasj das;jd ajd asjd oasjdo asjd;o "
+      "desc": "Hello this residance visa for familly apply."
     }
   ],
-  "country" :[
+  "country": [
     {
-      "id":1,
-      "name":"india",
-      "logo":"https://th.bing.com/th/id/OIP.dfNl0Opgmgz3ktk3dnlpoAHaHa?w=162&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3",
-      "image":"https://cdn.pixabay.com/photo/2015/04/23/22/01/mountains-736886_1280.jpg"
+      "id": "1",
+      "name": "india",
+      "logo": "https://th.bing.com/th/id/OIP.dfNl0Opgmgz3ktk3dnlpoAHaHa?w=162&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3",
+      "image": "https://cdn.pixabay.com/photo/2015/04/23/22/01/mountains-736886_1280.jpg"
     },
     {
-      "id":2,
-      "name":"india",
-      "logo":"https://th.bing.com/th/id/OIP.oqlpDsyfpt1cvRa5-GMxrAHaHa?w=179&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3",
-      "image":"https://cdn.pixabay.com/photo/2026/10/25/17/02/17-02-04-771_1280.jpg"
+      "id": "2",
+      "name": "india",
+      "logo": "https://th.bing.com/th/id/OIP.oqlpDsyfpt1cvRa5-GMxrAHaHa?w=179&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3",
+      "image": "https://cdn.pixabay.com/photo/2026/10/25/17/02/17-02-04-771_1280.jpg"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
