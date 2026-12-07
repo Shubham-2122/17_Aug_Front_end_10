@@ -14,6 +14,7 @@ import ServicesManage from './admin/Apages/ServicesManage'
 import ServicesAdd from './admin/Apages/ServicesAdd'
 import { Slide, ToastContainer } from 'react-toastify'
 import CountryManage from './admin/Apages/CountryManage'
+import Alogin from './admin/Apages/Alogin'
 
 function App() {
   return (
@@ -51,6 +52,7 @@ function App() {
         <Route path='/servicemange' element={<ServicesManage />} />
         <Route path='/serviceadd' element={<ServicesAdd />} />
         <Route path='/courtymange' element={<CountryManage />} />
+        <Route path='/alogin' element={<Alogin />} />
 
       </Routes>
     </BrowserRouter>
