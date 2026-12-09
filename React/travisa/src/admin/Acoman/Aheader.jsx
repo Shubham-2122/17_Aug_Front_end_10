@@ -1,7 +1,24 @@
-import React from 'react'
-import { Link, NavLink } from 'react-router-dom'
+import React, { useEffect } from 'react'
+import { Link, NavLink, useNavigate } from 'react-router-dom'
+import { toast } from 'react-toastify'
 
 function Aheader() {
+
+    const redirect = useNavigate()
+
+    useEffect(()=>{
+        if(!localStorage.getItem("Aid")){
+            redirect("/alogin")
+        }
+    })
+
+    const logout=()=>{
+        localStorage.removeItem("Aid")
+        localStorage.removeItem("Aname")
+        redirect("/alogin")
+        toast.success("Admin logout successfully")
+    }
+
   return (
     <div>
           <div>
@@ -52,6 +69,20 @@ function Aheader() {
                                         if(localStorage.getItem("Aid")){
                                             return(
                                                  <Link  className="nav-item nav-link">hello {localStorage.getItem("Aname")}</Link>
+                                            )
+                                        }
+                                    })()
+                                }
+                                {
+                                    (()=>{
+                                        if(localStorage.getItem("Aid")){
+                                            return(
+                                                <Link onClick={logout} className="nav-item nav-link">Alogout</Link>
+                                            )
+                                        }
+                                        else{
+                                            return(
+                                                 <Link to="/alogin" className="nav-item nav-link">Alogin</Link>
                                             )
                                         }
                                     })()

@@ -100,15 +100,12 @@ function Alogin() {
                                     <MDBInput value={form.email} onChange={getchange} name='email' wrapperClass='mb-4 mx-5 w-100' labelClass='text-white' label='Email address' id='formControlLg' type='email' size="lg" />
                                     <MDBInput value={form.password} onChange={getchange} name='password' wrapperClass='mb-4 mx-5 w-100' labelClass='text-white' label='Password' id='formControlLg' type='password' size="lg" />
 
-                                    <p className="small mb-3 pb-lg-2"><a class="text-white-50" href="#!">Forgot password?</a></p>
+
                                     <MDBBtn outline className='mx-2 px-5' color='white' size='lg'>
                                         Login
                                     </MDBBtn>
 
-                                    <div>
-                                        <p className="mb-0">Don't have an account? <a href="#!" class="text-white-50 fw-bold">Sign Up</a></p>
-
-                                    </div>
+                                   
                                 </MDBCardBody>
                             </MDBCard>
 

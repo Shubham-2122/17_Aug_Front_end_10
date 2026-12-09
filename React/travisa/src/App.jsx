@@ -15,6 +15,8 @@ import ServicesAdd from './admin/Apages/ServicesAdd'
 import { Slide, ToastContainer } from 'react-toastify'
 import CountryManage from './admin/Apages/CountryManage'
 import Alogin from './admin/Apages/Alogin'
+import Login from './wesbite/Pages/Login'
+import Register from './wesbite/Pages/Register'
 
 function App() {
   return (
@@ -43,6 +45,8 @@ function App() {
         <Route path='/feacture' element={<Feacture />} />
         <Route path='/countries' element={<Countries />} />
         <Route path='/contact' element={<Contact />} />
+        <Route path='/login' element={<Login />} />
+        <Route path='/newuser' element={<Register />} />
 
         <Route path='*' element={<NotFound />} />
 

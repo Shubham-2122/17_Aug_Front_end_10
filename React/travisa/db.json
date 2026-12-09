@@ -34,6 +34,13 @@
       "email": "nirav@gmail.com",
       "password": "4321",
       "status": "unblock"
+    },
+    {
+      "id": "ZLZ3lwxLQEw",
+      "name": "varj",
+      "email": "varj@gmail.com",
+      "password": "1234",
+      "status": "unblock"
     }
   ],
   "services": [
