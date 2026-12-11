@@ -57,7 +57,7 @@ function Header() {
                                     (()=>{
                                         if(localStorage.getItem("Uid")){
                                             return(
-                                                 <Link  className="nav-item nav-link">hello {localStorage.getItem("Uname")}</Link>
+                                                 <Link to="/edituser" className="nav-item nav-link">hello {localStorage.getItem("Uname")}</Link>
                                             )
                                         }
                                     })()

@@ -17,6 +17,7 @@ import CountryManage from './admin/Apages/CountryManage'
 import Alogin from './admin/Apages/Alogin'
 import Login from './wesbite/Pages/Login'
 import Register from './wesbite/Pages/Register'
+import Profile from './wesbite/Pages/Profile'
 
 function App() {
   return (
@@ -47,8 +48,8 @@ function App() {
         <Route path='/contact' element={<Contact />} />
         <Route path='/login' element={<Login />} />
         <Route path='/newuser' element={<Register />} />
-
         <Route path='*' element={<NotFound />} />
+        <Route path='/edituser' element={<Profile />} />
 
 
         {/* Admin route */}
