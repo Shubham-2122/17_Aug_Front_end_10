@@ -1,0 +1,40 @@
+Redux : javascript libery 
+Redux : Global state management,complex state
+
+
+react : signle store 
+      : react-redux : compoenent logic reduce 
+
+argular/vue : All store management / multiple store
+            : class
+
+React-redux : flow
+
+1) Store  	: shop store manage : state and function/action
+2) action 	: user action : action function run
+3) reducer	: shopekepper : logic : function
+
+
+react-redux : old version 2019
+1) Store : file single 
+2) Action : 3 action : combine action  
+3) reducer : 3 logic 
+
+compoent : user
+
+redux-toolkit : new version 2022
+1) store  : file single
+2) Slice  : action + reducer : proudct : 1, user : 1
+
+change hooks 
+1) useContext : state : useSelector : state/varibale access
+2) useReducer : function : useDispatch : function access
+
+
+
+
+
+
+
+
+
