@@ -1,0 +1,43 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "ved",
+      "email": "ved@gmail.com",
+      "password": "1234"
+    },
+    {
+      "id": "2",
+      "name": "ketan",
+      "email": "ketan@gmail.com",
+      "password": "1234"
+    },
+    {
+      "id": "3",
+      "name": "nirav",
+      "email": "nirav@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "3i7W4QUYTQI",
+      "name": "Jigar Thakkar",
+      "email": "englishstorytellingniche@gmail.com",
+      "password": "3254435"
+    }
+  ],
+  "admin": [
+    {
+      "id": "1",
+      "name": "admin",
+      "email": "admin@gmail.com",
+      "password": "1234"
+    },
+    {
+      "id": "2",
+      "name": "subadmin",
+      "email": "subadmin@gmail.com",
+      "password": "123456"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
