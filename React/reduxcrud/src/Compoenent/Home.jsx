@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react'
 import { useDispatch, useSelector } from 'react-redux'
-import { getUserAll } from '../Slice/userSlice'
+import { deleteUser, getUserAll } from '../Slice/userSlice'
 
 function Home() {
 
@@ -18,7 +18,7 @@ function Home() {
     return (
         <div>
             <div className="container">
-                <table className="table table-dark">
+                <table className="table mt-3 table-dark">
                     <thead>
                         <tr className='text-center'>
                             <th scope="col">#id</th>
@@ -38,7 +38,7 @@ function Home() {
                                         <td>
                                             <button className='btn btn-info'>View</button>
                                             <button className='btn btn-success mx-2'>Edit</button>
-                                            <button className='btn btn-danger'>Delete</button>
+                                            <button className='btn btn-danger' onClick={()=>dispatch(deleteUser(data.id))}>Delete</button>
 
                                         </td>
                                     </tr>

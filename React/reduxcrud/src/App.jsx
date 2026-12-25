@@ -3,6 +3,7 @@ import Home from './Compoenent/Home'
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import AddUser from './Compoenent/AddUser'
 import Header from './Coman/Header'
+import AdminHome from './Compoenent/AdminHome'
 
 function App() {
   return (
@@ -12,6 +13,7 @@ function App() {
         <Routes>
           <Route path='/' element={<Home />} />
           <Route path='/add' element={<AddUser />} />
+            <Route path='/admin' element={<AdminHome />} />
         </Routes>
       </BrowserRouter>
     </div>

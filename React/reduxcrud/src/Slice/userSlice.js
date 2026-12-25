@@ -26,6 +26,18 @@ export const NewUser = createAsyncThunk(
     }
 )
 
+export const deleteUser = createAsyncThunk(
+    'deleteUser',async(id,{rejectWithValue})=>{
+        try {
+            const res = await axios.delete(`http://localhost:3000/users/${id}`)
+            const result = await res.data 
+            return result;
+        } catch (error) {
+            return rejectWithValue(error)
+        }
+    }
+)
+
 export const userSlice = createSlice({
     name:"userDetails",
     initialState:{
@@ -75,6 +87,20 @@ export const userSlice = createSlice({
             state.loading = false
             state.reject = action.payload
         })
+
+        // ddelete user
+         .addCase(deleteUser.pending,(state,action)=>{
+            state.loading = true
+        })
+        .addCase(deleteUser.fulfilled,(state,action)=>{
+            state.loading = false
+            state.users = state.users.filter((data,index) => data.id !== action.payload.id)
+        })
+        .addCase(deleteUser.rejected,(state,action)=>{
+            state.loading = false
+            state.reject = action.payload
+        })
+
     }
 })
 
